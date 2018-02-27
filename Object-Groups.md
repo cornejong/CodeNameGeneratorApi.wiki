@@ -1,3 +1,5 @@
+### Here follows a list of the currently supported object groups.
+
 * largecat
 * snake
 * predator
